@@ -32,7 +32,7 @@ function addRows(dataTable) {
     [ 'Modules', 'M6', doDate(2026, 10, 29, 10,30), doDate(2026, 11, 10, 13,15)],
     [ 'Modules', 'M7', doDate(2026, 11, 12, 10,30), doDate(2026, 11, 17, 13,15)],
     [ 'Modules', 'M8', doDate(2026, 11, 24, 10,30), doDate(2026, 12,  1, 13,15)],
-    [ 'Modules', 'M9', doDate(2026, 12,  3, 10,30), doDate(2026, 12,  7, 13,15)],
+    [ 'Modules', 'M9', doDate(2026, 12,  3, 10,30), doDate(2026, 12,  3, 13,15)],
     // Homeworks
     addHW_Wed( '1 (M2)', 2026,  9,  3),
     addHW_Wed( '2 (M3)', 2026,  9, 17),
